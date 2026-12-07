@@ -1,3 +1,9 @@
+## About this repo
+
+Jaswanth's copy of [anthropics/launch-your-agent](https://github.com/anthropics/launch-your-agent), Anthropic's reference skill, kept for building AI agents. It's a Claude Code skill that takes you from an idea to a live agent on Claude Managed Agents: it interviews you about what you want (an internal worker, part of your product, or a customer-facing agent), scopes a first version, launches it in your own Anthropic account, tests and grades it, and can schedule it to run on its own. You end with a `my-agent/` folder holding the build sheet, API payloads, a launch script, tests and a plan for next versions. Open `claude` in this folder and type `/launch-your-agent`, then `/wrap-up` when you're done. It needs Claude Code and your own Anthropic API key (runs cost cents). Anthropic notes that it's a reference implementation: it isn't maintained and doesn't take contributions.
+
+---
+
 <!-- Copyright 2026 Anthropic PBC -->
 <!-- SPDX-License-Identifier: Apache-2.0 -->
 
